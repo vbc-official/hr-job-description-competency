@@ -1,0 +1,17 @@
+{
+  "name": "hr-job-description-competency",
+  "displayName": "Thiết kế Bản mô tả công việc (JD) và Khung năng lực vị trí",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-job-description-competency",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế Bản mô tả công việc (JD) và Khung năng lực vị trí - Xây dựng Bản mô tả công việc (Job Description - JD) chuẩn mực | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-job-description-competency cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-job-description-competency"
+  ]
+}
